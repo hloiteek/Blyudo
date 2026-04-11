@@ -14,8 +14,16 @@
   font-family: "Poppins-SB";
   src: url(Poppins-SemiBold.ttf);
 }
+@font-face {
+  font-family: "Raleway-R";
+  src: url(Raleway-v4020-Regular.otf);
+}
+@font-face {
+  font-family: "Tinos-B";
+  src: url(Tinos-Bold.ttf);
+}
 header {
-  width: 1237.56px;
+  width: 1440px;
   height: 819.87px;
 }
 header .glav {
@@ -31,6 +39,15 @@ header .zag {
 header .zagolovok {
   display: flex;
   flex-direction: column;
+}
+header .zachem {
+  width: 153.11px;
+  height: 40.09px;
+  border-radius: 126px;
+  border: none;
+  background-color: rgba(255, 136, 0, 0.2470588235);
+  color: #FF8A00;
+  font-family: "Raleway-R";
 }
 header .pred_zag {
   font-family: "Poppins-R";
@@ -53,6 +70,7 @@ header .orange {
   color: white;
   background-color: #FF8A00;
   font-family: "Poppins-SB";
+  font-size: 20px;
 }
 header .orange:hover {
   transition: background-color 0.3s;
@@ -67,6 +85,7 @@ header .green {
   color: white;
   background-color: #3FA72F;
   font-family: "Poppins-SB";
+  font-size: 20px;
 }
 header .green:hover {
   transition: background-color 0.3s;
@@ -89,6 +108,7 @@ header .glav_p .h {
 header .glav_p .w {
   font-family: "Poppins-R";
   justify-content: space-around;
+  text-decoration: none;
 }
 header .glav_p .e {
   display: flex;
@@ -107,10 +127,90 @@ header .glav_p .knopochka {
   color: white;
   background-color: #3FA72F;
   justify-content: space-around;
+  font-family: "Poppins-SB";
 }
 header .glav_p .knopochka:hover {
   transition: background-color 0.3s;
   background-color: #3FA72F;
   transform: translateY(2px);
   box-shadow: 0 2px 0 gray;
+}
+
+.glav2 {
+  width: 1440px;
+  height: 819px;
+  background-color: rgba(63, 167, 47, 0.2);
+}
+.glav2 .glav_p2 {
+  display: flex;
+  flex-direction: row;
+  width: 90%;
+  height: 80%;
+}
+.glav2 .zagolovok2 {
+  font-family: "Tinos-B";
+  font-size: 80px;
+}
+.glav2 .o {
+  color: #FF8A00;
+}
+.glav2 .just_txt {
+  font-family: "Poppins-R";
+}
+.glav2 .fff {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+}
+.glav2 .knop2 {
+  width: 232.42px;
+  height: 74.44px;
+  border-radius: 162px;
+  border: none;
+  background-color: #FF8A00;
+  color: white;
+  font-family: "Poppins-SB";
+  font-size: 20px;
+}
+
+.glav3 {
+  width: 1440px;
+  height: 819px;
+}
+.glav3 .centr {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.glav3 h1 {
+  font-family: "Tinos-B";
+  font-size: 80px;
+}
+.glav3 .vibor {
+  width: 90%;
+  height: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.glav3 .NVIBOR {
+  width: 232.42px;
+  height: 74.44px;
+  border: none;
+  border-radius: 162px;
+  background-color: black;
+  color: white;
+}
+.glav3 button {
+  width: 192.42px;
+  height: 74.44px;
+  border: none;
+  border-radius: 162px;
+  background-color: #D0CCC7;
+  color: black;
+  font-family: "Poppins-R";
+  font-size: 20px;
 }/*# sourceMappingURL=style.css.map */
